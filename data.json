@@ -50,7 +50,7 @@
     },
     {
       "name": "Gdansk",
-      "kind": "clean",
+      "kind": "urban",
       "no2_port_1e15": 2.43,
       "no2_background_1e15": 1.67,
       "enhancement_pct": 45.0
