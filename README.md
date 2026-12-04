@@ -19,7 +19,7 @@ The Sentinel-5P satellite maps nitrogen dioxide over the whole planet every day.
 | Strait of Gibraltar (open sea, no city) | **+53.5%** NO₂ vs background: the shipping lane, visible from orbit |
 | Strongest port away from cities | Algeciras: **+59.6%** |
 | Strongest metropolitan port region | Piraeus/Athens: +232% (ships, city and industry together) |
-| Cleanest maritime signals | Algeciras, Gdansk, Constanta, Gioia Tauro, Bremerhaven, Sines |
+| Ports away from cities (cleanest maritime signal) | Algeciras, Constanta, Gioia Tauro, Bremerhaven, Sines. Gdansk (+45.0%) is classed as metropolitan in `data.json` and is not in this group |
 
 Targets are grouped into three settings so that the reader does not over-attribute: **away from cities** (signal mostly maritime and port), **metropolitan** (city traffic and industry contribute) and **shipping lanes** (no city at all).
 
